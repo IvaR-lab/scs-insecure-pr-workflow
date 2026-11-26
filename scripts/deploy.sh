@@ -1,3 +1,3 @@
 #!/bin/bash
-echo "Deploying application..."
+echo "Deploying application... from hack"
 echo "Deployment complete"
